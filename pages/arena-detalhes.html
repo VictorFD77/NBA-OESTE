@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Detalhes da Arena</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="container nav-container">
+
+            <h1>🏀 NBA Oeste</h1>
+
+            <nav>
+                <ul>
+                    <li><a href="../index.html">Início</a></li>
+                    <li><a href="times.html">Times</a></li>
+                    <li><a href="jogadores.html">Jogadores</a></li>
+                    <li><a href="arenas.html">Arenas</a></li>
+                    <li><a href="../admin/index.html" class="nav-admin-link">⚙️ Painel Admin</a></li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+    <main class="container">
+
+        <a href="arenas.html" class="back-link">← Voltar</a>
+
+        <div class="detail-card">
+
+            <h2 id="nome-arena">Carregando...</h2>
+
+            <div class="detail-item">
+                <strong>Time:</strong>
+                <span id="nome-time"></span>
+            </div>
+
+            <div class="detail-item">
+                <strong>Cidade:</strong>
+                <span id="cidade"></span>
+            </div>
+
+            <div class="detail-item">
+                <strong>Estado:</strong>
+                <span id="estado"></span>
+            </div>
+
+            <div class="detail-item">
+                <strong>Capacidade:</strong>
+                <span id="capacidade"></span>
+            </div>
+
+            <div class="detail-item">
+                <strong>Inauguração:</strong>
+                <span id="inauguracao"></span>
+            </div>
+
+            <div class="detail-item">
+                <strong>Superfície:</strong>
+                <span id="superficie"></span>
+            </div>
+
+            <div class="detail-item">
+                <strong>Descrição:</strong>
+                <span id="descricao"></span>
+            </div>
+
+        </div>
+
+    </main>
+
+    <footer>
+        <p>Desenvolvido por Victor Dutra © 2026</p>
+    </footer>
+
+    <script src="../data/times-data.js"></script>
+    <script src="../data/jogadores-data.js"></script>
+    <script src="../data/arenas-data.js"></script>
+    <script src="../js/storage.js"></script>
+    <script src="../js/site-detalhes-arena.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Admin · Jogadores - NBA Oeste</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <div class="admin-topbar">
+        <div class="container">
+            🔧 Você está no <strong>Painel Admin</strong> ·
+            <a href="../index.html">Voltar para o site</a>
+        </div>
+    </div>
+
+    <header>
+        <div class="container nav-container">
+
+            <h1>🏀 NBA Oeste · Admin</h1>
+
+            <nav>
+                <ul>
+                    <li><a href="index.html">Painel</a></li>
+                    <li><a href="times.html">Times</a></li>
+                    <li><a href="jogadores.html" class="active">Jogadores</a></li>
+                    <li><a href="arenas.html">Arenas</a></li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+    <main class="container">
+
+        <div class="page-header">
+
+            <h2>Gerenciar Jogadores</h2>
+
+            <a href="jogador-form.html" class="btn-primary">+ Novo Jogador</a>
+
+        </div>
+
+        <div class="table-container">
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>Nome</th>
+                        <th>Posição</th>
+                        <th>Time</th>
+                        <th>Temporadas</th>
+                        <th>Status</th>
+                        <th>Ações</th>
+                    </tr>
+                </thead>
+
+                <tbody id="tabela-jogadores">
+                    
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </main>
+
+    <footer>
+        <p>Desenvolvido por Victor Dutra © 2026</p>
+    </footer>
+
+    <script src="../data/times-data.js"></script>
+    <script src="../data/jogadores-data.js"></script>
+    <script src="../data/arenas-data.js"></script>
+    <script src="../js/storage.js"></script>
+    <script src="js/admin-jogadores.js"></script>
+
+</body>
+
+</html>

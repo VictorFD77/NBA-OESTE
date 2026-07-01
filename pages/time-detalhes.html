@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Detalhes do Time</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="container nav-container">
+
+            <h1>🏀 NBA Oeste</h1>
+
+            <nav>
+                <ul>
+                    <li><a href="../index.html">Início</a></li>
+                    <li><a href="times.html">Times</a></li>
+                    <li><a href="jogadores.html">Jogadores</a></li>
+                    <li><a href="arenas.html">Arenas</a></li>
+                    <li><a href="../admin/index.html" class="nav-admin-link">⚙️ Painel Admin</a></li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+    <main class="container">
+
+        <a href="times.html" class="back-link">← Voltar</a>
+
+        <div class="detail-card">
+
+            <h2 id="nome-time">Carregando...</h2>
+
+            <div class="detail-item">
+                <strong>Cidade:</strong>
+                <span id="cidade"></span>
+            </div>
+
+            <div class="detail-item">
+                <strong>Fundação:</strong>
+                <span id="fundacao"></span>
+            </div>
+
+            <div class="detail-item">
+                <strong>Arena:</strong>
+                <span id="arena"></span>
+            </div>
+
+            <div class="detail-item">
+                <strong>Títulos:</strong>
+                <span id="titulos"></span>
+            </div>
+
+            <div class="detail-item">
+                <strong>Cores:</strong>
+                <span id="cores"></span>
+            </div>
+
+        </div>
+
+    </main>
+
+    <footer>
+        <p>Desenvolvido por Victor Dutra © 2026</p>
+    </footer>
+
+    <script src="../data/times-data.js"></script>
+    <script src="../data/jogadores-data.js"></script>
+    <script src="../data/arenas-data.js"></script>
+    <script src="../js/storage.js"></script>
+    <script src="../js/site-detalhes-time.js"></script>
+
+</body>
+
+</html>

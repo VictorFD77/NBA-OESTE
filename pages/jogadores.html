@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Jogadores - NBA Oeste</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="container nav-container">
+
+            <h1>🏀 NBA Oeste</h1>
+
+            <nav>
+                <ul>
+                    <li><a href="../index.html">Início</a></li>
+                    <li><a href="times.html">Times</a></li>
+                    <li><a href="jogadores.html" class="active">Jogadores</a></li>
+                    <li><a href="arenas.html">Arenas</a></li>
+                    <li><a href="../admin/index.html" class="nav-admin-link">⚙️ Painel Admin</a></li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+    <main>
+
+        <div class="container page-header">
+            <h2>Jogadores Lendários</h2>
+        </div>
+
+        <div class="busca-container">
+            <div class="busca-box">
+                <span class="busca-icone">🔎</span>
+                <input
+                    type="text"
+                    id="busca"
+                    placeholder="Buscar por nome, posição ou time...">
+            </div>
+        </div>
+
+        <div id="grid-jogadores" class="vitrine-grid">
+            <!-- JS vai preencher -->
+        </div>
+
+    </main>
+
+    <footer>
+        <p>Desenvolvido por Victor Dutra © 2026</p>
+    </footer>
+
+    <script src="../data/times-data.js"></script>
+    <script src="../data/jogadores-data.js"></script>
+    <script src="../data/arenas-data.js"></script>
+    <script src="../js/storage.js"></script>
+    <script src="../js/avatar.js"></script>
+    <script src="../js/site-jogadores.js"></script>
+
+</body>
+
+</html>

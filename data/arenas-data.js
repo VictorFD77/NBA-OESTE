@@ -1,0 +1,122 @@
+const ARENAS_PADRAO = [
+    {
+        id: 1,
+        nome: "Crypto.com Arena",
+        timeId: 1,
+        nomeTime: "Los Angeles Lakers",
+        cidade: "Los Angeles",
+        estado: "Califórnia",
+        capacidade: 19068,
+        inauguracao: 1999,
+        superficie: "Madeira (Parquet)",
+        descricao: "Uma das arenas mais icônicas do esporte mundial, localizada no coração de Los Angeles."
+    },
+    {
+        id: 2,
+        nome: "Chase Center",
+        timeId: 2,
+        nomeTime: "Golden State Warriors",
+        cidade: "San Francisco",
+        estado: "Califórnia",
+        capacidade: 18064,
+        inauguracao: 2019,
+        superficie: "Madeira (Parquet)",
+        descricao: "Arena moderna à beira da baía de San Francisco, inaugurada em 2019."
+    },
+    {
+        id: 3,
+        nome: "Footprint Center",
+        timeId: 3,
+        nomeTime: "Phoenix Suns",
+        cidade: "Phoenix",
+        estado: "Arizona",
+        capacidade: 18422,
+        inauguracao: 1992,
+        superficie: "Madeira (Parquet)",
+        descricao: "Palco das grandes temporadas dos Suns de Charles Barkley e Steve Nash."
+    },
+    {
+        id: 4,
+        nome: "American Airlines Center",
+        timeId: 4,
+        nomeTime: "Dallas Mavericks",
+        cidade: "Dallas",
+        estado: "Texas",
+        capacidade: 19200,
+        inauguracao: 2001,
+        superficie: "Madeira (Parquet)",
+        descricao: "Sede do título histórico dos Mavs em 2011 sob comando de Dirk Nowitzki."
+    },
+    {
+        id: 5,
+        nome: "Ball Arena",
+        timeId: 5,
+        nomeTime: "Denver Nuggets",
+        cidade: "Denver",
+        estado: "Colorado",
+        capacidade: 19520,
+        inauguracao: 1999,
+        superficie: "Madeira (Parquet)",
+        descricao: "A maior altitude entre as arenas da NBA, torcida considerada a mais barulhenta."
+    },
+    {
+        id: 6,
+        nome: "Target Center",
+        timeId: 6,
+        nomeTime: "Minnesota Timberwolves",
+        cidade: "Minneapolis",
+        estado: "Minnesota",
+        capacidade: 18978,
+        inauguracao: 1990,
+        superficie: "Madeira (Parquet)",
+        descricao: "Casa dos Timberwolves desde a fundação do time em 1989."
+    },
+    {
+        id: 7,
+        nome: "FedExForum",
+        timeId: 7,
+        nomeTime: "Memphis Grizzlies",
+        cidade: "Memphis",
+        estado: "Tennessee",
+        capacidade: 17794,
+        inauguracao: 2004,
+        superficie: "Madeira (Parquet)",
+        descricao: "Palco das temporadas Grit-and-Grind dos Grizzlies com Gasol e Conley."
+    },
+    {
+        id: 8,
+        nome: "Golden 1 Center",
+        timeId: 8,
+        nomeTime: "Sacramento Kings",
+        cidade: "Sacramento",
+        estado: "Califórnia",
+        capacidade: 17500,
+        inauguracao: 2016,
+        superficie: "Madeira (Parquet)",
+        descricao: "Uma das arenas mais modernas da NBA, aberta em 2016 com tecnologia de ponta."
+    },
+    {
+        id: 9,
+        nome: "Paycom Center",
+        timeId: 9,
+        nomeTime: "Oklahoma City Thunder",
+        cidade: "Oklahoma City",
+        estado: "Oklahoma",
+        capacidade: 18203,
+        inauguracao: 2002,
+        superficie: "Madeira (Parquet)",
+        descricao: "Conhecido pela torcida apaixonada, palco dos grandes jogos de Durant e Westbrook."
+    },
+    {
+        id: 10,
+        nome: "Frost Bank Center",
+        timeId: 10,
+        nomeTime: "San Antonio Spurs",
+        cidade: "San Antonio",
+        estado: "Texas",
+        capacidade: 18418,
+        inauguracao: 2002,
+        superficie: "Madeira (Parquet)",
+        descricao: "Palco de quatro dos cinco títulos da dinastia Spurs de Tim Duncan."
+    }
+];
